@@ -29,10 +29,10 @@ Encapsulation, inheritance (`Person` -> `Player`, `Coach`; `BasePanel` -> pages)
 
 ## How to run (NetBeans)
 1. Open the project in NetBeans.
-2. Right-click **Libraries > Add JAR/Folder** and add `ucanaccess-5.4.0-uber.jar`.
+2. The UCanAccess JAR is already in `lib`. If NetBeans reports it missing, right-click **Libraries > Add JAR/Folder** and select it.
 3. Keep all Java files in the `footballclub` package.
 4. Put `coaches.txt` in the project folder (next to `src`).
-5. Run `MainFrame.java` (Shift + F6).
+5. Press F6 (Run Project). The program starts at `LoginFrame.java`.
 
 ## Login
 Username: `admin`  Password: `admin123` (demo account). You can also register a new account.
